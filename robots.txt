@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://anvylcoal.github.io/portofolio-anvyl/sitemap.xml
